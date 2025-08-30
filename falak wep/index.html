@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فلك - متجر ملابس شبابي</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <canvas id="star-canvas"></canvas>
+
+  <!-- اسم المتجر في الأعلى -->
+  <header class="store-header">
+    <h1 class="store-logo">فلك</h1>
+    <span class="star-icon">★</span>
+    <p class="store-sub">ملابس شبابية عصرية</p>
+  </header>
+
+  <!-- المنتجات -->
+  <main class="container">
+    <section id="products">
+      <h2 class="section-title">منتجاتنا</h2>
+      <div class="product-grid">
+        <article class="card">
+          <img src="img/1.webp" class="product-img">
+          <h3>تي شيرت بشعار الماركة بقصة مربعة مزينة بالغليتر قطن</h3>
+          <p class="price">EGP 0.00</p>
+        </article>
+        <article class="card">
+          <img src="img/2.webp" class="product-img">
+          <h3>تيشيرت بالشعار باللون الاسود</h3>
+          <p class="price">EGP 0.00</p>
+        </article>
+        <article class="card">
+          <img src="img/3.jpg" class="product-img">
+          <h3>تي شيرت بشعار الماركة قطن كالفن كلاين أزرق</h3>
+          <p class="price">EGP 0.00</p>
+        </article>
+        <article class="card">
+          <img src="img/4.webp" class="product-img">
+          <h3> تي شيرت قطن بشعار الماركة بلون متدرج كالفن كلاين أزرق</h3>
+          <p class="price">EGP 0.00</p>
+        </article>
+        <article class="card">
+          <img src="img/5.jpg" class="product-img">
+          <h3>تيشيرت بالشعار باللون الأزرق للرجال</h3>
+          <p class="price">EGP 0.00</p>
+        </article>
+        <article class="card">
+          <img src="img/6.webp" class="product-img">
+          <h3>تيشرت رجالي نص كم حوض قطن - رصاصي - مسيري - ملابس داخلية</h3>
+          <p class="price">EGP 0.00</p>
+          <article class="card">
+          <img src="img/6.webp" class="product-img">
+          <h3>تيشرت رجالي نص كم حوض قطن - رصاصي - مسيري - ملابس داخلية</h3>
+          <p class="price">EGP 0.00</p
+        </article>
+      </div>
+    </section>
+
+    <!-- التواصل -->
+    <section id="contact" class="contact">
+      <h2 class="section-title">تواصل معنا</h2>
+      <p>📞 رقم الهاتف: <a href="tel:+201152828231">01152828231</a></p>
+      <p>📍 العنوان: مجيريا مركز اشمون المنوفية بجوار كوبري العمدة</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/fathya.fathya.75" id="fb-link"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.tiktok.com/@ahmedfathy584?_t=ZS-8zHzyeX29QN&_r=1" id="tiktok-link"><i class="fab fa-tiktok"></i></a>
+      </div>
+      <p>👤 صاحب المتجر: <strong>ا/احمد فتحي عبد السميع</strong></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> فلك - جميع الحقوق محفوظة</p>
+  </footer>
+    <!-- نافذة منبثقة للصور -->
+  <div id="imgModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImg">
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
